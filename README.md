@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 2 problems · 0 labs · 0 math · 4 intuition
+**7** solved · 3 problems · 0 labs · 0 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Batch Iterator for Dataset](https://www.deep-ml.com/problems/30) | easy | 2025-06-27 | [solution](problems/0030-batch-iterator-for-dataset) |
 | [Generate a Confusion Matrix for Binary Classification](https://www.deep-ml.com/problems/75) | easy | 2026-12-31 | [solution](problems/0075-generate-a-confusion-matrix-for-binary-classification) |
+| [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2025-07-06 | [solution](problems/0024-single-neuron) |
 
 ## Intuition
 
