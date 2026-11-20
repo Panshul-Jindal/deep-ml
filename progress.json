@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:40:37.280Z",
+  "generated_at": "2026-12-31T10:40:40.007Z",
   "items": {
     "intuition:zoom-in": {
       "kind": "intuition",
@@ -91,6 +91,32 @@
       "last_pushed_at": "2025-07-06T18:39:31.887Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1072": {
+      "kind": "problem",
+      "id": "1072",
+      "title": "Pairwise Cosine Similarity Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1072",
+      "path": "problems/1072-pairwise-cosine-similarity-matrix",
+      "first_solved_at": "2026-11-20T05:05:02.539Z",
+      "last_pushed_at": "2026-11-20T05:05:02.539Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-11-20T05:25:11.646Z",
+      "last_pushed_at": "2026-11-20T05:25:11.646Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
