@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:04:19.725Z",
+  "generated_at": "2026-12-31T11:40:05.872Z",
   "items": {
     "intuition:zoom-in": {
       "kind": "intuition",
@@ -154,6 +154,19 @@
       "path": "math/0127-precision-and-recall-at-a-threshold",
       "first_solved_at": "2026-12-31T11:04:19.060Z",
       "last_pushed_at": "2026-12-31T11:04:19.060Z"
+    },
+    "problem:276": {
+      "kind": "problem",
+      "id": "276",
+      "title": "Implement ROC Curve Calculation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/276",
+      "path": "problems/0276-implement-roc-curve-calculation",
+      "first_solved_at": "2026-12-31T11:40:05.058Z",
+      "last_pushed_at": "2026-12-31T11:40:05.058Z",
+      "language": "python",
+      "lines": 67
     }
   }
 }

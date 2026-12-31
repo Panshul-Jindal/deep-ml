@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 6 problems · 0 labs · 1 math · 5 intuition
+**13** solved · 7 problems · 0 labs · 1 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Generate a Confusion Matrix for Binary Classification](https://www.deep-ml.com/problems/75) | easy | 2026-12-31 | [solution](problems/0075-generate-a-confusion-matrix-for-binary-classification) |
 | [Pairwise Cosine Similarity Matrix](https://www.deep-ml.com/problems/1072) | easy | 2026-11-20 | [solution](problems/1072-pairwise-cosine-similarity-matrix) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2025-07-06 | [solution](problems/0024-single-neuron) |
+| [Implement ROC Curve Calculation](https://www.deep-ml.com/problems/276) | medium | 2026-12-31 | [solution](problems/0276-implement-roc-curve-calculation) |
 
 ## Math
 
