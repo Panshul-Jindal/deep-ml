@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:40:40.007Z",
+  "generated_at": "2026-12-31T10:45:23.321Z",
   "items": {
     "intuition:zoom-in": {
       "kind": "intuition",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-11-20T05:25:11.646Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1217": {
+      "kind": "problem",
+      "id": "1217",
+      "title": "Compute TPR and FPR from Classifications",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1217",
+      "path": "problems/1217-compute-tpr-and-fpr-from-classifications",
+      "first_solved_at": "2026-12-31T10:45:22.536Z",
+      "last_pushed_at": "2026-12-31T10:45:22.536Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
