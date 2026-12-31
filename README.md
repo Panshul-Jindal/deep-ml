@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 6 problems · 0 labs · 0 math · 5 intuition
+**12** solved · 6 problems · 0 labs · 1 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Generate a Confusion Matrix for Binary Classification](https://www.deep-ml.com/problems/75) | easy | 2026-12-31 | [solution](problems/0075-generate-a-confusion-matrix-for-binary-classification) |
 | [Pairwise Cosine Similarity Matrix](https://www.deep-ml.com/problems/1072) | easy | 2026-11-20 | [solution](problems/1072-pairwise-cosine-similarity-matrix) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2025-07-06 | [solution](problems/0024-single-neuron) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Precision and Recall at a Threshold](https://www.deep-ml.com/math-problems/127) | easy | 2026-12-31 | [solution](math/0127-precision-and-recall-at-a-threshold) |
 
 ## Intuition
 
