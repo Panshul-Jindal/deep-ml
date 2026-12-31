@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 0 problems · 0 labs · 0 math · 2 intuition
+**3** solved · 0 problems · 0 labs · 0 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-31 | [solution](intuition/fair-share-fair-share) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-16 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Zoom in](https://www.deep-ml.com/intuition/zoom-in) | easy | 2026-12-12 | [solution](intuition/zoom-in-zoom-in) |
 
